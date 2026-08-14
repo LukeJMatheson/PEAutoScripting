@@ -1,0 +1,20 @@
+PEAutoScripting License
+
+Copyright (c) 2026 LukeJMatheson. All rights reserved.
+
+Permission is granted to use the PEAutoScripting software library for personal and commercial applications.
+
+You may:
+- Use the PEAutoScripting library in your own applications.
+- Distribute applications that use the PEAutoScripting library, including the accompanying PEAutoScripting library as a dependency of your distributed application.
+
+You may not:
+- Modify, reverse engineer, decompile, disassemble, or create derivative works of the PEAutoScripting library.
+- Redistribute, sublicense, sell, or distribute the PEAutoScripting library itself as a standalone product without written permission from the copyright holder.
+
+The official source repository for PEAutoScripting is:
+https://github.com/LukeJMatheson/PEAutoScripting
+
+The PEAutoScripting library is provided "AS IS", without warranty of any kind.
+
+This copyright notice and license must be included with all distributed copies of the PEAutoScripting library.
